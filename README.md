@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Muhammad Asikulla Atik</h1>
+<h1 align="center">Hi 👋, I'm Ashik Ahmed</h1>
 <h3 align="center">Junior Frontend Developer | React | Tailwind CSS | JavaScript | MERN Stack Learner</h3>
 
 <p align="center">
