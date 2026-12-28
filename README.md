@@ -1,3 +1,4 @@
+<img src="https://res.cloudinary.com/dhcnqftuj/image/upload/v1798489537/aefb0248-2ef7-4dc8-b932-f7dc4c8010c0_fmddp9.webp" </img>
 <h1 align="center">Hi 👋, I'm Ashik Ahmed</h1>
 <h3 align="center">Junior Frontend Developer | React | Tailwind CSS | JavaScript | MERN Stack Learner</h3>
 
